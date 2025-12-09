@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Données brutes (optionnel, mais conseillé)
+# dataset_ssh.csv
